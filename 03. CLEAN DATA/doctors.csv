@@ -1,0 +1,40 @@
+doctor_id,doctor_name,department_id,specialization
+1,Dr. Rajesh Krishnan,1,General Physician
+2,Dr. Arun Selvam,1,Internal Medicine
+3,Dr. Mohan Murugan,1,Diabetology
+4,Dr. Vignesh Krishnan,1,General Physician
+5,Dr. Harish Anand,1,Internal Medicine
+6,Dr. Suresh Gopal,1,Diabetology
+7,Dr. Anitha Raj,2,Emergency Medicine
+8,Dr. Arun Subramanian,2,Trauma Care
+9,Dr. Senthil Murugan,2,Emergency Medicine
+10,Dr. Revathi Mani,2,Trauma Care
+11,Dr. Arun Anand,2,Emergency Medicine
+12,Dr. Senthil Anand,3,Joint Replacement
+13,Dr. Anitha Murugan,3,Spine Surgery
+14,Dr. Divya Gopal,3,Sports Medicine
+15,Dr. Bala Kumar,3,Joint Replacement
+16,Dr. Naveen Narayanan,4,Pediatrician
+17,Dr. Manoj Natarajan,4,Neonatology
+18,Dr. Priya Selvam,4,Pediatrician
+19,Dr. Vignesh Pillai,4,Neonatology
+20,Dr. Naveen Devi,5,Obstetrics
+21,Dr. Ramesh Subramanian,5,Gynecologic Oncology
+22,Dr. Meena Krishnan,5,Fertility
+23,Dr. Kavitha Raman,5,Obstetrics
+24,Dr. Swathi Selvam,6,Interventional Cardiology
+25,Dr. Sangeetha Raj,6,Clinical Cardiology
+26,Dr. Gokul Balaji,6,Interventional Cardiology
+27,Dr. Deepa Krishnan,6,Clinical Cardiology
+28,Dr. Vimala Sundaram,7,Dermatology
+29,Dr. Suresh Anand,7,Cosmetology
+30,Dr. Dinesh Mani,7,Dermatology
+31,Dr. Keerthana Raman,8,ENT Surgeon
+32,Dr. Nandhini Pillai,8,Audiology
+33,Dr. Manoj Subramanian,8,ENT Surgeon
+34,Dr. Karthik Murugan,9,Neurologist
+35,Dr. Naveen Rangan,9,Neurosurgery
+36,Dr. Suresh Murugan,9,Neurologist
+37,Dr. Janani Krishnan,10,Cataract Surgery
+38,Dr. Meena Selvam,10,Retina Specialist
+39,Dr. Divya Raman,10,Cataract Surgery
